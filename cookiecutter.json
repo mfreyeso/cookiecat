@@ -1,0 +1,18 @@
+{
+  "author": "Your Name",
+  "email": "you@example.com",
+  "author_github_handle": "your-handle",
+  "project_name": "my-harness-project",
+  "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '-').replace('_', '-') }}",
+  "package_name": "{{ cookiecutter.project_slug.replace('-', '_') }}",
+  "project_description": "A minimal Python harness project.",
+  "python_version": ["3.12", "3.13", "3.14"],
+  "include_docker": ["y", "n"],
+  "include_data_science": ["n", "y"],
+  "include_fastapi": ["n", "y"],
+  "include_agent_stack": ["n", "y"],
+  "open_source_license": ["MIT license", "Apache Software License 2.0", "Not open source"],
+  "_copy_without_render": [
+    ".agents/skills/*"
+  ]
+}
